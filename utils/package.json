@@ -1,15 +1,15 @@
 {
   "name": " @eilichev/moleculer-service-types",
-  "version": "0.0.3",
+  "version": "0.0.5",
   "description": "Type-safe Moleculer service definitions with automatic type extraction",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
     "dist"
   ],
-    "repository": {
+  "repository": {
     "type": "git",
-    "url": "git+https://github.com"
+    "url": "https://github.com/eilichev/moleculer-service-types"
   },
   "scripts": {
     "build": "tsc",
