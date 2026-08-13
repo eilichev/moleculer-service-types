@@ -1,0 +1,30 @@
+{
+  "name": " @eilichev/moleculer-service-types",
+  "version": "0.0.3",
+  "description": "Type-safe Moleculer service definitions with automatic type extraction",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "moleculer",
+    "typescript",
+    "microservices",
+    "type-safe",
+    "service-broker"
+  ],
+  "author": "eilichev",
+  "license": "MIT",
+  "peerDependencies": {
+    "moleculer": ">=0.14.0"
+  },
+  "devDependencies": {
+    "moleculer": "^0.14.35",
+    "typescript": "^4.9.5"
+  }
+}
